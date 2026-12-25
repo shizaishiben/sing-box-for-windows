@@ -23,8 +23,8 @@ internal sealed record RemoteServer(string Id, string Name, string Url, string S
 internal sealed class Preferences : IDisposable
 {
     public static readonly string DirectoryPath =
-        Registry.LocalMachine.OpenSubKey(@"SOFTWARE\reF1nd\sing-box")?.GetValue("ApplicationDataDirectory")
-            is string { Length: > 0 } path ? path : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "sing-box-reF1nd");
+        Registry.LocalMachine.OpenSubKey(@"SOFTWARE\xuzhimo\sing-box")?.GetValue("ApplicationDataDirectory")
+            is string { Length: > 0 } path ? path : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "sing-box-xuzhimo");
     public static readonly string CacheDirectory = Path.Combine(DirectoryPath, "application_cache");
 
     private readonly SqliteConnection _database = new(new SqliteConnectionStringBuilder

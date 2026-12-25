@@ -62,7 +62,7 @@ internal static class ApplicationReports
         using var writer = new Utf8JsonWriter(stream, new JsonWriterOptions { Indented = true });
         writer.WriteStartObject();
         writer.WriteString("source", "Application");
-        writer.WriteString("processName", "SFW-reF1nd");
+        writer.WriteString("processName", "SFW-xuzhimo");
         writer.WriteString("processPath", Environment.ProcessPath);
         writer.WriteString("appVersion", BuildInfo.Version);
         writer.WriteString("platform", RuntimeInformation.OSDescription);

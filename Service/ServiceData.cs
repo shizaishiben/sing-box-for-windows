@@ -11,7 +11,7 @@ internal static class ServiceData
     private const string LegacyDaemonSid = "S-1-5-80-899819529-4214315778-725746392-392242921-3911902626";
     private const string SettingsFile = "settings.json";
     private const string LegacySettingsFile = "security.json";
-    private const string InstallKey = @"HKEY_LOCAL_MACHINE\SOFTWARE\reF1nd\sing-box";
+    private const string InstallKey = @"HKEY_LOCAL_MACHINE\SOFTWARE\xuzhimo\sing-box";
     private const string OfficialInstallKey = @"SOFTWARE\SagerNet\sing-box";
     private static readonly string[] OfficialProductKeys =
     [

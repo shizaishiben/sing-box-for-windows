@@ -220,7 +220,7 @@
     <value>Connect</value>
   </data>
   <data name="ConnectToServiceFailed" xml:space="preserve">
-    <value>Could not connect to the sing-box-reF1nd service.</value>
+    <value>Could not connect to the sing-box-xuzhimo service.</value>
   </data>
   <data name="ConnectViaSSH" xml:space="preserve">
     <value>Connect via SSH</value>
@@ -370,7 +370,7 @@
     <value>Couldn’t update profile</value>
   </data>
   <data name="CouldntUpdateSingBox" xml:space="preserve">
-    <value>Couldn’t update sing-box-reF1nd</value>
+    <value>Couldn’t update sing-box-xuzhimo</value>
   </data>
   <data name="CrashReport" xml:space="preserve">
     <value>Crash report</value>
@@ -880,7 +880,7 @@
     <value>Kill all connections to free memory when the service memory exceeds the limit.</value>
   </data>
   <data name="LanguageChangeNotice" xml:space="preserve">
-    <value>Restart sing-box-reF1nd to apply the new language.</value>
+    <value>Restart sing-box-xuzhimo to apply the new language.</value>
   </data>
   <data name="LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Language</value>
@@ -1441,7 +1441,7 @@
     <value>Service not installed</value>
   </data>
   <data name="ServiceNotRunning" xml:space="preserve">
-    <value>The sing-box-reF1nd service is not running</value>
+    <value>The sing-box-xuzhimo service is not running</value>
   </data>
   <data name="ServiceNotRunningStatus" xml:space="preserve">
     <value>Service not running</value>
@@ -1537,10 +1537,10 @@
     <value>Signature mismatch</value>
   </data>
   <data name="SignatureMismatchDescription" xml:space="preserve">
-    <value>The downloaded installer signature does not match the installed sing-box-reF1nd service.</value>
+    <value>The downloaded installer signature does not match the installed sing-box-xuzhimo service.</value>
   </data>
   <data name="SingBoxProfile" xml:space="preserve">
-    <value>sing-box-reF1nd profile</value>
+    <value>sing-box-xuzhimo profile</value>
   </data>
   <data name="SixtySeconds" xml:space="preserve">
     <value>60 seconds</value>

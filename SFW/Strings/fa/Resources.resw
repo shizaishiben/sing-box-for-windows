@@ -220,7 +220,7 @@
     <value>اتصال</value>
   </data>
   <data name="ConnectToServiceFailed" xml:space="preserve">
-    <value>اتصال به سرویس sing-box-reF1nd ممکن نشد.</value>
+    <value>اتصال به سرویس sing-box-xuzhimo ممکن نشد.</value>
   </data>
   <data name="ConnectViaSSH" xml:space="preserve">
     <value>اتصال از طریق SSH</value>
@@ -370,7 +370,7 @@
     <value>به‌روزرسانی پیکربندی ممکن نشد</value>
   </data>
   <data name="CouldntUpdateSingBox" xml:space="preserve">
-    <value>به‌روزرسانی sing-box-reF1nd ممکن نشد</value>
+    <value>به‌روزرسانی sing-box-xuzhimo ممکن نشد</value>
   </data>
   <data name="CrashReport" xml:space="preserve">
     <value>گزارش خرابی</value>
@@ -607,7 +607,7 @@
     <value>فعال‌سازی گزارش مصرف انرژی</value>
   </data>
   <data name="EncryptWithAgeForProjectS" xml:space="preserve">
-    <value>رمزگذاری با age برای reF1nd</value>
+    <value>رمزگذاری با age برای xuzhimo</value>
   </data>
   <data name="EncryptedArchive" xml:space="preserve">
     <value>بایگانی رمزگذاری‌شده</value>
@@ -880,7 +880,7 @@
     <value>هنگام تجاوز حافظه سرویس از حد مجاز، تمام اتصال‌ها را برای آزادسازی حافظه قطع کنید.</value>
   </data>
   <data name="LanguageChangeNotice" xml:space="preserve">
-    <value>برای اعمال زبان جدید، sing-box-reF1nd را مجدداً راه‌اندازی کنید.</value>
+    <value>برای اعمال زبان جدید، sing-box-xuzhimo را مجدداً راه‌اندازی کنید.</value>
   </data>
   <data name="LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>زبان</value>
@@ -1321,7 +1321,7 @@
     <value>فایل‌های پیکربندی ممکن است حاوی محتوای خصوصی باشند و نباید عمومی شوند.</value>
   </data>
   <data name="ReportEncryptionDescription" xml:space="preserve">
-    <value>{0} یک ابزار رمزگذاری نامتقارن مدرن و امن است. هنگام فعال‌سازی، فایل zip با کلید عمومی reF1nd رمزگذاری می‌شود تا بتوان آن را به‌صورت عمومی منتشر کرد، مثلاً در issueهای گیت‌هاب.</value>
+    <value>{0} یک ابزار رمزگذاری نامتقارن مدرن و امن است. هنگام فعال‌سازی، فایل zip با کلید عمومی xuzhimo رمزگذاری می‌شود تا بتوان آن را به‌صورت عمومی منتشر کرد، مثلاً در issueهای گیت‌هاب.</value>
   </data>
   <data name="ReportLogPrivacyNotice" xml:space="preserve">
     <value>فایل‌های گزارش و پیکربندی ممکن است حاوی محتوای خصوصی باشند و نباید عمومی شوند.</value>
@@ -1441,7 +1441,7 @@
     <value>سرویس نصب نشده است</value>
   </data>
   <data name="ServiceNotRunning" xml:space="preserve">
-    <value>سرویس sing-box-reF1nd در حال اجرا نیست</value>
+    <value>سرویس sing-box-xuzhimo در حال اجرا نیست</value>
   </data>
   <data name="ServiceNotRunningStatus" xml:space="preserve">
     <value>سرویس در حال اجرا نیست</value>
@@ -1537,10 +1537,10 @@
     <value>عدم تطابق امضا</value>
   </data>
   <data name="SignatureMismatchDescription" xml:space="preserve">
-    <value>امضای نصب‌کنندهٔ دانلودشده با سرویس نصب‌شدهٔ sing-box-reF1nd مطابقت ندارد.</value>
+    <value>امضای نصب‌کنندهٔ دانلودشده با سرویس نصب‌شدهٔ sing-box-xuzhimo مطابقت ندارد.</value>
   </data>
   <data name="SingBoxProfile" xml:space="preserve">
-    <value>پیکربندی sing-box-reF1nd</value>
+    <value>پیکربندی sing-box-xuzhimo</value>
   </data>
   <data name="SixtySeconds" xml:space="preserve">
     <value>60 ثانیه</value>

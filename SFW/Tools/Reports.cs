@@ -680,7 +680,7 @@ internal sealed partial class ToolsPage
         var encrypted = encryptToggle.IsOn;
         var withConfig = hasConfig && includeConfig.IsOn;
         var withLog = hasLog ? includeLog.IsOn : true;
-        var name = $"sing-box-reF1nd-{report.Entry.Name}.zip" + (encrypted ? ".age" : "");
+        var name = $"sing-box-xuzhimo-{report.Entry.Name}.zip" + (encrypted ? ".age" : "");
         if (action == ContentDialogResult.Secondary)
         {
             var path = TemporaryFile(name);

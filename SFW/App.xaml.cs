@@ -34,9 +34,9 @@ public partial class App : Application
     {
         AppDomain.CurrentDomain.UnhandledException += (_, args) =>
             HandleFatal((Exception)args.ExceptionObject);
-        SetCurrentProcessExplicitAppUserModelID("io.reF1nd.sfw");
+        SetCurrentProcessExplicitAppUserModelID("io.xuzhimo.sfw");
         WinRT.ComWrappersSupport.InitializeComWrappers();
-        var instance = AppInstance.FindOrRegisterForKey("reF1nd.SFW");
+        var instance = AppInstance.FindOrRegisterForKey("xuzhimo.SFW");
         var activation = AppInstance.GetCurrent().GetActivatedEventArgs();
         if (!instance.IsCurrent)
         {
@@ -139,7 +139,7 @@ public partial class App : Application
                     if (value.Length > TaildropSend.Length) files.Add(Path.GetFullPath(value[TaildropSend.Length..]));
                 }
                 else if (value == "--start-at-login") login = true;
-                else if (value.StartsWith("sing-box-ref1nd://", StringComparison.OrdinalIgnoreCase) ||
+                else if (value.StartsWith("sing-box-xuzhimo://", StringComparison.OrdinalIgnoreCase) ||
                          value.StartsWith("sing-box://", StringComparison.OrdinalIgnoreCase) ||
                          value.EndsWith(".bpf", StringComparison.OrdinalIgnoreCase) ||
                          value.EndsWith(".json", StringComparison.OrdinalIgnoreCase)) profile = value;

@@ -120,7 +120,7 @@ internal sealed partial class SignInWindow : Window
         try
         {
             var directory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "reF1nd", "SFW", _profile.Directory);
+                "xuzhimo", "SFW", _profile.Directory);
             _environment = await CoreWebView2Environment.CreateWithOptionsAsync(null, directory, null);
             if (_closed) return;
             await _browser.EnsureCoreWebView2Async(_environment, ControllerOptions());

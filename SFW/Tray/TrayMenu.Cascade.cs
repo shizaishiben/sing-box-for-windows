@@ -71,7 +71,7 @@ internal sealed partial class TrayMenu
         if (icon.Y >= work.Y && icon.Y + icon.Height <= work.Y + work.Height)
             y = _above ? icon.Y : icon.Y + icon.Height;
         var root = new Grid { RequestedTheme = theme, FlowDirection = L.Direction };
-        var host = new Window { Title = "sing-box-reF1nd", Content = root };
+        var host = new Window { Title = "sing-box-xuzhimo", Content = root };
         host.AppWindow.SetPresenter(OverlappedPresenter.CreateForContextMenu());
         host.AppWindow.IsShownInSwitchers = false;
         var window = WindowNative.GetWindowHandle(host);

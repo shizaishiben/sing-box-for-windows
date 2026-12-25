@@ -209,7 +209,7 @@ internal sealed class ProfileController
                     throw new InvalidDataException(L.Get("ChooseAJSONOrBPFFile"));
             }
         }
-        else if (Uri.TryCreate(source, UriKind.Absolute, out var uri) && (uri.Scheme is "sing-box" or "sing-box-ref1nd") && uri.Host == "import-remote-profile")
+        else if (Uri.TryCreate(source, UriKind.Absolute, out var uri) && (uri.Scheme is "sing-box" or "sing-box-xuzhimo") && uri.Host == "import-remote-profile")
         {
             var link = Libbox.ParseRemoteProfileImportLink(source);
             var confirm = new ContentDialog

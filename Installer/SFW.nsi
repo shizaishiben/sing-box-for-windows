@@ -12,19 +12,19 @@ SetFont "Segoe UI" 9
 !include x64.nsh
 !include WinVer.nsh
 
-!define PRODUCT "sing-box-reF1nd"
-!define PRODUCT_ID "a3134e78-f42e-5b87-b700-54c78ed07b2a"
-!define APP_ID "io.reF1nd.sfw"
-!define APP_EXE "SFW-reF1nd.exe"
-!define LEGACY_APP_EXE "sing-box-reF1nd.exe"
-!define SERVICE_EXE "SFW.Service-reF1nd.exe"
+!define PRODUCT "sing-box-xuzhimo"
+!define PRODUCT_ID "9c4fd879-1fa2-43fa-8d6b-dcc8b88ca4c6"
+!define APP_ID "io.xuzhimo.sfw"
+!define APP_EXE "SFW-xuzhimo.exe"
+!define LEGACY_APP_EXE "sing-box-xuzhimo.exe"
+!define SERVICE_EXE "SFW.Service-xuzhimo.exe"
 !define UNINSTALL_ROOT "Software\Microsoft\Windows\CurrentVersion\Uninstall"
 !define UNINSTALL_KEY "${UNINSTALL_ROOT}\${PRODUCT_ID}"
-!define UNINSTALL_EXE "Uninstall sing-box-reF1nd.exe"
-!define PROTOCOL "Software\Classes\sing-box-ref1nd"
+!define UNINSTALL_EXE "Uninstall sing-box-xuzhimo.exe"
+!define PROTOCOL "Software\Classes\sing-box-xuzhimo"
 !define LEGACY_PROTOCOL "Software\Classes\sing-box"
-!define PROFILE_PROGID "reF1nd.SFW.Profile"
-!define LEGACY_PROFILE_PROGID "sing-box-reF1nd profile"
+!define PROFILE_PROGID "xuzhimo.SFW.Profile"
+!define LEGACY_PROFILE_PROGID "sing-box-xuzhimo profile"
 !define PROFILE "Software\Classes\${PROFILE_PROGID}"
 !define LEGACY_PROFILE "Software\Classes\${LEGACY_PROFILE_PROGID}"
 !define COMMAND '"$INSTDIR\${APP_EXE}" "%1"'
@@ -42,18 +42,18 @@ SetFont "Segoe UI" 9
   !finalize '${SIGN_COMMAND} "%1"' = 0
 !endif
 
-Name "sing-box-reF1nd"
+Name "sing-box-xuzhimo"
 BrandingText " "
 OutFile "..\build\SFW-${VERSION}-${ARCH}.exe"
 VIProductVersion "${FILE_VERSION}"
-VIAddVersionKey /LANG=1033 "ProductName" "sing-box-reF1nd"
+VIAddVersionKey /LANG=1033 "ProductName" "sing-box-xuzhimo"
 VIAddVersionKey /LANG=1033 "ProductVersion" "${VERSION}"
 VIAddVersionKey /LANG=1033 "FileVersion" "${VERSION}"
-VIAddVersionKey /LANG=1033 "FileDescription" "sing-box for Windows (reF1nd) Setup"
-VIAddVersionKey /LANG=1033 "CompanyName" "reF1nd"
+VIAddVersionKey /LANG=1033 "FileDescription" "sing-box for Windows (xuzhimo) Setup"
+VIAddVersionKey /LANG=1033 "CompanyName" "xuzhimo"
 VIAddVersionKey /LANG=1033 "LegalCopyright" "Copyright © nekohasekai"
 
-!define APP_FILENAME "sing-box-reF1nd"
+!define APP_FILENAME "sing-box-xuzhimo"
 !if "${ARCH}" == "x64"
   !define APP_64
 !else if "${ARCH}" == "arm64"
@@ -106,10 +106,10 @@ Var finishRunCheckbox
 !macro Initialize
   SetRegView 64
   SetShellVarContext all
-  System::Call 'kernel32::CreateMutexW(p 0, i 0, w "Global\reF1nd.SFW.Setup") p .r0 ?e'
+  System::Call 'kernel32::CreateMutexW(p 0, i 0, w "Global\xuzhimo.SFW.Setup") p .r0 ?e'
   Pop $1
   ${If} $1 == 183
-    MessageBox MB_ICONSTOP "Another sing-box-reF1nd setup is running." /SD IDOK
+    MessageBox MB_ICONSTOP "Another sing-box-xuzhimo setup is running." /SD IDOK
     Abort
   ${EndIf}
   InitPluginsDir
@@ -143,7 +143,7 @@ Function .onInit
   ${If} $INSTDIR == ""
     StrCpy $INSTDIR "$previousInstallDir"
     ${If} $INSTDIR == ""
-      StrCpy $INSTDIR "$PROGRAMFILES64\sing-box-reF1nd"
+      StrCpy $INSTDIR "$PROGRAMFILES64\sing-box-xuzhimo"
     ${EndIf}
   ${EndIf}
   ${GetParameters} $R0
@@ -233,7 +233,7 @@ FunctionEnd
       StrCpy $ServiceError ""
       ${Break}
     ${EndIf}
-    MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "Could not close sing-box-reF1nd (error $0)." /SD IDCANCEL IDRETRY retryClose
+    MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "Could not close sing-box-xuzhimo (error $0)." /SD IDCANCEL IDRETRY retryClose
     ${If} $Staging != ""
       RMDir /r "$Staging"
     ${EndIf}
@@ -244,7 +244,7 @@ FunctionEnd
 !macroend
 
 !define RUN_KEY "Software\Microsoft\Windows\CurrentVersion\Run"
-!define RUN_VALUE "SFW-reF1nd"
+!define RUN_VALUE "SFW-xuzhimo"
 !define STARTUP_APPROVED_KEY "Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run"
 !macro MigrateLogin name
   ReadRegStr $0 HKU "$ServiceUserSid\${RUN_KEY}" "${name}"
@@ -283,9 +283,9 @@ FunctionEnd
   WriteRegStr HKLM "Software\Classes\AppUserModelId\${APP_ID}" "IconUri" "$INSTDIR\Assets\icon.ico"
   WriteRegStr HKLM "Software\${PRODUCT_ID}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKLM "Software\${PRODUCT_ID}" "ShortcutName" "${PRODUCT}"
-  WriteRegStr HKLM "${UNINSTALL_KEY}" "DisplayName" "sing-box for Windows (reF1nd)"
+  WriteRegStr HKLM "${UNINSTALL_KEY}" "DisplayName" "sing-box for Windows (xuzhimo)"
   WriteRegStr HKLM "${UNINSTALL_KEY}" "DisplayVersion" "${VERSION}"
-  WriteRegStr HKLM "${UNINSTALL_KEY}" "Publisher" "reF1nd"
+  WriteRegStr HKLM "${UNINSTALL_KEY}" "Publisher" "xuzhimo"
   WriteRegStr HKLM "${UNINSTALL_KEY}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKLM "${UNINSTALL_KEY}" "DisplayIcon" '"$INSTDIR\${APP_EXE}",0'
   WriteRegStr HKLM "${UNINSTALL_KEY}" "UninstallString" '"$INSTDIR\${UNINSTALL_EXE}"'
@@ -299,7 +299,7 @@ FunctionEnd
     SetRegView 64
   ${EndIf}
 
-  WriteRegStr HKLM "${PROFILE}" "" "sing-box-reF1nd profile"
+  WriteRegStr HKLM "${PROFILE}" "" "sing-box-xuzhimo profile"
   WriteRegStr HKLM "${PROFILE}\DefaultIcon" "" '"$INSTDIR\${APP_EXE}",0'
   WriteRegStr HKLM "${PROFILE}\shell\open\command" "" '${COMMAND}'
   WriteRegStr HKLM "Software\Classes\.bpf\OpenWithProgids" "${PROFILE_PROGID}" ""
@@ -346,7 +346,7 @@ FunctionEnd
       ${EndIf}
     ${EndIf}
   ${EndIf}
-  WriteRegStr HKLM "${PROTOCOL}" "" "URL:sing-box-ref1nd"
+  WriteRegStr HKLM "${PROTOCOL}" "" "URL:sing-box-xuzhimo"
   WriteRegStr HKLM "${PROTOCOL}" "URL Protocol" ""
   WriteRegStr HKLM "${PROTOCOL}\DefaultIcon" "" '"$INSTDIR\${APP_EXE}",0'
   WriteRegStr HKLM "${PROTOCOL}\shell\open\command" "" '${COMMAND}'
@@ -367,10 +367,10 @@ FunctionEnd
   WriteRegStr HKLM "${TAILDROP_VERB_REGISTRY_KEY}" "MultiSelectModel" "Player"
   WriteRegStr HKLM "${TAILDROP_VERB_REGISTRY_KEY}\command" "" '"$INSTDIR\${APP_EXE}" --taildrop-send="%1"'
   ${If} $ServiceUserSid != ""
-    !insertmacro MigrateLogin "electron.app.sing-box-reF1nd"
-    !insertmacro MigrateLogin "io.reF1nd.sfw"
-    !insertmacro MigrateLogin "sing-box-reF1nd"
-    !insertmacro MigrateLogin "SFW-reF1nd"
+    !insertmacro MigrateLogin "electron.app.sing-box-xuzhimo"
+    !insertmacro MigrateLogin "io.xuzhimo.sfw"
+    !insertmacro MigrateLogin "sing-box-xuzhimo"
+    !insertmacro MigrateLogin "SFW-xuzhimo"
   ${EndIf}
 
   SetOutPath "$INSTDIR"
@@ -389,7 +389,7 @@ FunctionEnd
   System::Call 'shell32::SHChangeNotify(i 0x08000000, i 0, p 0, p 0)'
 !macroend
 
-Section "sing-box-reF1nd"
+Section "sing-box-xuzhimo"
   !insertmacro customInstallBeforeInstallationChanges
   DetailPrint "$(copyingApplicationFiles)"
   ClearErrors

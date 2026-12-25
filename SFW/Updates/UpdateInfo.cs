@@ -16,9 +16,9 @@ internal partial class UpdateJson : JsonSerializerContext { }
 internal sealed record UpdateInfo(string VersionName, string ReleaseURL, string DownloadURL,
     string ReleaseNotes, bool IsPrerelease, long FileSize, string? Digest = null)
 {
-    internal const string ReleasesRepository = "reF1nd/sing-box-releases";
+    internal const string ReleasesRepository = "shizaishiben/sing-box";
     internal const string ReleasesUrl = $"https://github.com/{ReleasesRepository}/releases";
-    internal const string MinimumNativeVersion = "1.15.0-beta.2-reF1nd";
+    internal const string MinimumNativeVersion = "1.15.0-beta.2-xuzhimo";
     private const string Api = $"https://api.github.com/repos/{ReleasesRepository}/releases";
     private const string DownloadPrefix = $"https://github.com/{ReleasesRepository}/releases/download/";
     private static readonly string Architecture = RuntimeInformation.OSArchitecture.ToString().ToLowerInvariant();

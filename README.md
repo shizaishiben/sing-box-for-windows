@@ -1,9 +1,9 @@
-# sing-box-for-windows (reF1nd)
+# sing-box-for-windows (xuzhimo)
 
-Windows client fork for [reF1nd/sing-box](https://github.com/reF1nd/sing-box), based on SagerNet/sing-box-for-windows.
+Windows client fork for [shizaishiben/sing-box](https://github.com/shizaishiben/sing-box), based on SagerNet/sing-box-for-windows.
 
 - Documentation: https://ref1nd.github.io/sing-box-docs/en/docs/
-- Releases: https://github.com/reF1nd/sing-box-releases/releases
+- Releases: https://github.com/shizaishiben/sing-box/releases
 
 ## License
 

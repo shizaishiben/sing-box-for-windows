@@ -34,15 +34,15 @@ namespace Box.Installer
 
         private static IEnumerable<Process> ApplicationProcesses(string directory)
         {
-            var current = Path.Combine(directory, "SFW-reF1nd.exe");
-            var legacy = Path.Combine(directory, "sing-box-reF1nd.exe");
+            var current = Path.Combine(directory, "SFW-xuzhimo.exe");
+            var legacy = Path.Combine(directory, "sing-box-xuzhimo.exe");
             foreach (var process in Process.GetProcesses())
             {
                 string executable;
                 try
                 {
-                    if (!string.Equals(process.ProcessName, "SFW-reF1nd", StringComparison.OrdinalIgnoreCase) &&
-                        !string.Equals(process.ProcessName, "sing-box-reF1nd", StringComparison.OrdinalIgnoreCase))
+                    if (!string.Equals(process.ProcessName, "SFW-xuzhimo", StringComparison.OrdinalIgnoreCase) &&
+                        !string.Equals(process.ProcessName, "sing-box-xuzhimo", StringComparison.OrdinalIgnoreCase))
                     {
                         process.Dispose();
                         continue;

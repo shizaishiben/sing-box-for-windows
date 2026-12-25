@@ -1,9 +1,9 @@
 <Project>
   <PropertyGroup Condition="'$(MSBuildProjectName)' == 'SFW' or '$(MSBuildProjectName)' == 'Service'">
-    <Version>1.15.0-beta.6-reF1nd</Version>
+    <Version>1.15.0-beta.6-xuzhimo</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <Company>reF1nd</Company>
-    <Product>sing-box-reF1nd</Product>
+    <Company>xuzhimo</Company>
+    <Product>sing-box-xuzhimo</Product>
     <Platforms>x64;ARM64</Platforms>
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == '' and '$(Platform)' == 'ARM64'">win-arm64</RuntimeIdentifier>
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>

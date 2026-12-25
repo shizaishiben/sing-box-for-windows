@@ -220,7 +220,7 @@
     <value>連線</value>
   </data>
   <data name="ConnectToServiceFailed" xml:space="preserve">
-    <value>無法連線到 sing-box-reF1nd 服務。</value>
+    <value>無法連線到 sing-box-xuzhimo 服務。</value>
   </data>
   <data name="ConnectViaSSH" xml:space="preserve">
     <value>透過 SSH 連線</value>
@@ -370,7 +370,7 @@
     <value>無法更新設定檔</value>
   </data>
   <data name="CouldntUpdateSingBox" xml:space="preserve">
-    <value>無法更新 sing-box-reF1nd</value>
+    <value>無法更新 sing-box-xuzhimo</value>
   </data>
   <data name="CrashReport" xml:space="preserve">
     <value>當機報告</value>
@@ -607,7 +607,7 @@
     <value>啟用電源報告</value>
   </data>
   <data name="EncryptWithAgeForProjectS" xml:space="preserve">
-    <value>使用 age 為 reF1nd 加密</value>
+    <value>使用 age 為 xuzhimo 加密</value>
   </data>
   <data name="EncryptedArchive" xml:space="preserve">
     <value>加密壓縮檔</value>
@@ -880,7 +880,7 @@
     <value>當服務記憶體超出限制時，終止所有連線以釋放記憶體。</value>
   </data>
   <data name="LanguageChangeNotice" xml:space="preserve">
-    <value>請重新啟動 sing-box-reF1nd 以套用新語言。</value>
+    <value>請重新啟動 sing-box-xuzhimo 以套用新語言。</value>
   </data>
   <data name="LanguageComboBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>語言</value>
@@ -1321,7 +1321,7 @@
     <value>設定檔案可能包含隱私內容，不應公開分享。</value>
   </data>
   <data name="ReportEncryptionDescription" xml:space="preserve">
-    <value>{0} 是一個現代且安全的非對稱加密工具。啟用後，zip 檔案將使用 reF1nd 的公鑰加密，以便公開發佈（例如在 GitHub Issue 中）。</value>
+    <value>{0} 是一個現代且安全的非對稱加密工具。啟用後，zip 檔案將使用 xuzhimo 的公鑰加密，以便公開發佈（例如在 GitHub Issue 中）。</value>
   </data>
   <data name="ReportLogPrivacyNotice" xml:space="preserve">
     <value>日誌和設定檔案可能包含隱私內容，不應公開分享。</value>
@@ -1441,7 +1441,7 @@
     <value>服務未安裝</value>
   </data>
   <data name="ServiceNotRunning" xml:space="preserve">
-    <value>sing-box-reF1nd 服務未執行</value>
+    <value>sing-box-xuzhimo 服務未執行</value>
   </data>
   <data name="ServiceNotRunningStatus" xml:space="preserve">
     <value>服務未執行</value>
@@ -1537,10 +1537,10 @@
     <value>簽章不符</value>
   </data>
   <data name="SignatureMismatchDescription" xml:space="preserve">
-    <value>下載的安裝程式簽章與已安裝的 sing-box-reF1nd 服務不符。</value>
+    <value>下載的安裝程式簽章與已安裝的 sing-box-xuzhimo 服務不符。</value>
   </data>
   <data name="SingBoxProfile" xml:space="preserve">
-    <value>sing-box-reF1nd 設定檔</value>
+    <value>sing-box-xuzhimo 設定檔</value>
   </data>
   <data name="SixtySeconds" xml:space="preserve">
     <value>60 秒</value>

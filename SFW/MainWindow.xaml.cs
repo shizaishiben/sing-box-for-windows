@@ -66,7 +66,7 @@ public sealed partial class MainWindow : Window
         _preferences = preferences;
         InitializeComponent();
         Root.FlowDirection = L.Direction;
-        Title = "sing-box-reF1nd";
+        Title = "sing-box-xuzhimo";
         AppTheme.SetTitleBar(this, AppTitle);
         AppWindow.SetIcon(Path.Combine(AppContext.BaseDirectory, "Assets", "icon.ico"));
         _placement = new WindowPlacement(this, _preferences);
@@ -231,7 +231,7 @@ public sealed partial class MainWindow : Window
                 catch (Exception error) { ShowError(error.Message); }
                 return;
             }
-            if ((uri.Scheme is "sing-box" or "sing-box-ref1nd") && uri.Query.Length > 1 &&
+            if ((uri.Scheme is "sing-box" or "sing-box-xuzhimo") && uri.Query.Length > 1 &&
                 (uri.Host == "taildrop" || uri is { Host: "", AbsolutePath: "taildrop" }))
             {
                 var endpoint = new Windows.Foundation.WwwFormUrlDecoder(uri.Query[1..]).FirstOrDefault(p => p.Name == "endpoint")?.Value;
