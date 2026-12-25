@@ -13,7 +13,7 @@ SetFont "Segoe UI" 9
 !include WinVer.nsh
 
 !define PRODUCT "sing-box-xuzhimo"
-!define PRODUCT_ID "9c4fd879-1fa2-43fa-8d6b-dcc8b88ca4c6"
+!define PRODUCT_ID "af734288-fa6a-5fde-82f7-6bf18e82de75"
 !define APP_ID "io.xuzhimo.sfw"
 !define APP_EXE "SFW-xuzhimo.exe"
 !define LEGACY_APP_EXE "sing-box-xuzhimo.exe"

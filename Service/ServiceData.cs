@@ -8,7 +8,7 @@ namespace SFW.Service;
 
 internal static class ServiceData
 {
-    private const string LegacyDaemonSid = "S-1-5-80-899819529-4214315778-725746392-392242921-3911902626";
+    private const string LegacyDaemonSid = "S-1-5-80-2433506276-3807105883-3880193492-2041583646-3691748183";
     private const string SettingsFile = "settings.json";
     private const string LegacySettingsFile = "security.json";
     private const string InstallKey = @"HKEY_LOCAL_MACHINE\SOFTWARE\xuzhimo\sing-box";
