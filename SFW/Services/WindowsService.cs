@@ -8,7 +8,7 @@ internal static partial class WindowsService
     internal const string Executable = "SFW.Service-xuzhimo.exe";
     internal const string DataDirectoryName = "sing-box-daemon-xuzhimo";
     internal const string CrashDumpFolder = @"%LOCALAPPDATA%\xuzhimo\SFW\crash_dumps";
-    internal const string ProductRegistryKey = @"SOFTWARE\a3134e78-f42e-5b87-b700-54c78ed07b2a";
+    internal const string ProductRegistryKey = @"SOFTWARE\af734288-fa6a-5fde-82f7-6bf18e82de75";
     internal static readonly string LegacyInstallDirectory = Path.Combine(
         !string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("ProgramW6432"))
             ? Environment.GetEnvironmentVariable("ProgramW6432")!
