@@ -28,7 +28,7 @@ internal static class BuildInfo
 
     private static bool TryStripForkSuffix(string version, out string baseVersion)
     {
-        const string marker = "-reF1nd";
+        const string marker = "-xuzhimo";
         var core = NormalizeBaseVersion(version);
         var suffix = core.LastIndexOf(marker, StringComparison.Ordinal);
         if (suffix > 0)

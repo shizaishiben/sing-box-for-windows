@@ -16,7 +16,7 @@ internal sealed unsafe partial class TrayIcon : IDisposable
     private const uint Message = 1, Icon = 2, Tip = 4, ShowTip = 0x80;
     private const uint Select = 0x400, KeySelect = 0x401, ContextMenu = 0x7B, DoubleClick = 0x203;
     private const nuint SubclassId = 0x534657;
-    private static readonly uint CallbackMessage = RegisterWindowMessageW("reF1nd.SFW.TrayIcon");
+    private static readonly uint CallbackMessage = RegisterWindowMessageW("xuzhimo.SFW.TrayIcon");
     private static readonly uint TaskbarCreated = RegisterWindowMessageW("TaskbarCreated");
 
     private readonly nint _window;
@@ -94,7 +94,7 @@ internal sealed unsafe partial class TrayIcon : IDisposable
         var data = Data(Message | Icon | Tip | ShowTip);
         data.Callback = CallbackMessage;
         data.Icon = _runtime.Local.Running ? _connected : _disconnected;
-        CopyText(data.Tip, 128, "sing-box-reF1nd");
+        CopyText(data.Tip, 128, "sing-box-xuzhimo");
         if (IsVisible && Shell_NotifyIconW(Modify, &data) != 0) return;
         IsVisible = Shell_NotifyIconW(Add, &data) != 0;
         if (IsVisible)

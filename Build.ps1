@@ -28,5 +28,5 @@ dotnet publish "$PSScriptRoot/Service/Service.csproj" -c Release -r $rid -o $ser
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
 dotnet publish "$PSScriptRoot/SFW/SFW.csproj" -c $Configuration -r $rid -o $output -p:RestoreForce=true "-p:PublishAot=$($Configuration -eq 'Release')" @properties
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
-Copy-Item "$service/SFW.Service-reF1nd.exe" $output -Force
-Join-Path $output 'SFW-reF1nd.exe'
+Copy-Item "$service/SFW.Service-xuzhimo.exe" $output -Force
+Join-Path $output 'SFW-xuzhimo.exe'

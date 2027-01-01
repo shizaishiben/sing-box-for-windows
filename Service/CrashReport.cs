@@ -8,7 +8,7 @@ namespace SFW.Service;
 
 internal static class CrashReport
 {
-    internal const string LocalDumpsKey = @"SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\SFW.Service-reF1nd.exe";
+    internal const string LocalDumpsKey = @"SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\SFW.Service-xuzhimo.exe";
     private static volatile Tuple<string, string>? _paths;
     private static int _recorded;
 

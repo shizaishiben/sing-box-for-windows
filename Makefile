@@ -47,6 +47,6 @@ release: build
 build/installer/InstallerSupport.exe: Installer/Support/InstallerSupport.csproj $(wildcard Installer/Support/*.cs)
 	dotnet build $< -c Release -o build/installer
 
-setup: $(SOURCE)/SFW-reF1nd.exe $(SOURCE)/SFW.Service-reF1nd.exe build/installer/InstallerSupport.exe
+setup: $(SOURCE)/SFW-xuzhimo.exe $(SOURCE)/SFW.Service-xuzhimo.exe build/installer/InstallerSupport.exe
 	makensis -V2 -INPUTCHARSET UTF8 -DARCH=$(ARCH) -DVERSION=$(VERSION) -DFILE_VERSION=$(firstword $(subst -, ,$(VERSION))).0 \
 		-DSIZE_KB=$$(du -sk $(SOURCE) | cut -f1) Installer/SFW.nsi

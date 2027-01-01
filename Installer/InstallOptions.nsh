@@ -1,5 +1,5 @@
-!define INSTALLATION_LAYOUT_REGISTRY_KEY "Software\reF1nd\sing-box"
-!define TAILDROP_VERB_REGISTRY_KEY "Software\Classes\*\shell\Taildrop-reF1nd"
+!define INSTALLATION_LAYOUT_REGISTRY_KEY "Software\xuzhimo\sing-box"
+!define TAILDROP_VERB_REGISTRY_KEY "Software\Classes\*\shell\Taildrop-xuzhimo"
 
 Var installationValidationDialog
 Var installationValidationRepairButton
@@ -149,7 +149,7 @@ FunctionEnd
   StrCpy $previousInstallationID ""
   StrCpy $dataMigrationPrepared 0
   SetShellVarContext all
-  StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-reF1nd"
+  StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-xuzhimo"
   StrCpy $0 0
   ReadRegDWORD $0 HKLM "${INSTALLATION_LAYOUT_REGISTRY_KEY}" "LayoutVersion"
   ${if} $0 == 2
@@ -178,7 +178,7 @@ FunctionEnd
     Pop $installationID
   ${endif}
   ${if} $daemonDataDirectory == ""
-    StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-reF1nd"
+    StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-xuzhimo"
   ${endif}
   StrCpy $previousApplicationDataDirectory $applicationDataDirectory
   StrCpy $previousDaemonDataDirectory $daemonDataDirectory
@@ -186,7 +186,7 @@ FunctionEnd
   ${if} $hasExistingInstallation == 0
     ${if} $hasInstallationLayout == 0
     ${andif} $ServiceUserSid != ""
-      StrCpy $applicationDataDirectory "$APPDATA\sing-box-reF1nd"
+      StrCpy $applicationDataDirectory "$APPDATA\sing-box-xuzhimo"
     ${endif}
     ${GetParameters} $R0
     ClearErrors
@@ -207,7 +207,7 @@ FunctionEnd
     ${endif}
   ${endif}
   ${if} $applicationDataDirectory == ""
-    StrCpy $fixedApplicationDataDirectory "$APPDATA\sing-box-reF1nd"
+    StrCpy $fixedApplicationDataDirectory "$APPDATA\sing-box-xuzhimo"
     StrCpy $userIndependentApplicationData ${BST_CHECKED}
   ${else}
     StrCpy $fixedApplicationDataDirectory $applicationDataDirectory
@@ -218,13 +218,13 @@ FunctionEnd
   ${if} $0 == ""
     StrCpy $0 "$APPDATA"
   ${endif}
-  StrCpy $userApplicationDataDirectory "$0\sing-box-reF1nd"
+  StrCpy $userApplicationDataDirectory "$0\sing-box-xuzhimo"
   SetShellVarContext all
   StrCpy $defaultInstallationDirectory $INSTDIR
   StrCpy $defaultApplicationDataDirectory $applicationDataDirectory
   StrCpy $defaultDaemonDataDirectory $daemonDataDirectory
   StrCpy $workingDirectory $daemonDataDirectory
-  StrCpy $dataTransitionStatePath "$APPDATA\sing-box-reF1nd-installer\data-transition.json"
+  StrCpy $dataTransitionStatePath "$APPDATA\sing-box-xuzhimo-installer\data-transition.json"
   InitPluginsDir
   File /oname=$PLUGINSDIR\installer-preflight.ps1 "installer-preflight.ps1"
   File /oname=$PLUGINSDIR\installer-data.ps1 "installer-data.ps1"
@@ -981,7 +981,7 @@ FunctionEnd
   StrCpy $applicationDataDirectory ""
   StrCpy $installationID ""
   SetShellVarContext all
-  StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-reF1nd"
+  StrCpy $daemonDataDirectory "$APPDATA\sing-box-daemon-xuzhimo"
   StrCpy $0 0
   ReadRegDWORD $0 HKLM "${INSTALLATION_LAYOUT_REGISTRY_KEY}" "LayoutVersion"
   ${if} $0 == 2
@@ -1014,8 +1014,8 @@ FunctionEnd
         StrCpy $0 "$LOCALAPPDATA"
         SetShellVarContext all
       ${endif}
-      RMDir /r "$0\reF1nd\SFW"
-      RMDir "$0\reF1nd"
+      RMDir /r "$0\xuzhimo\SFW"
+      RMDir "$0\xuzhimo"
       DeleteRegKey HKLM "${INSTALLATION_LAYOUT_REGISTRY_KEY}"
     ${endif}
 !macroend

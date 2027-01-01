@@ -197,7 +197,7 @@ public sealed partial class SettingsPage : UserControl
         {
             Login.Toggled -= ChangeLogin;
             using var run = Registry.CurrentUser.OpenSubKey(RunKey);
-            Login.IsOn = string.Equals(run?.GetValue("SFW-reF1nd") as string, Executable + " --start-at-login", StringComparison.OrdinalIgnoreCase);
+            Login.IsOn = string.Equals(run?.GetValue("SFW-xuzhimo") as string, Executable + " --start-at-login", StringComparison.OrdinalIgnoreCase);
         }
         catch (Exception error) { Error?.Invoke(error.Message); }
         finally { Login.Toggled += ChangeLogin; }
@@ -215,8 +215,8 @@ public sealed partial class SettingsPage : UserControl
         try
         {
             using var key = Registry.CurrentUser.CreateSubKey(RunKey);
-            if (Login.IsOn) key.SetValue("SFW-reF1nd", Executable + " --start-at-login");
-            else key.DeleteValue("SFW-reF1nd", false);
+            if (Login.IsOn) key.SetValue("SFW-xuzhimo", Executable + " --start-at-login");
+            else key.DeleteValue("SFW-xuzhimo", false);
         }
         catch (Exception error)
         {
@@ -232,8 +232,8 @@ public sealed partial class SettingsPage : UserControl
     private void OpenDocumentation(object sender, RoutedEventArgs e) => OpenUri($"https://ref1nd.github.io/sing-box-docs/{L.Language}/docs/");
     private void OpenChangelog(object sender, RoutedEventArgs e) => OpenUri($"https://ref1nd.github.io/sing-box-docs/{L.Language}/docs/changelog/");
     private void OpenConfiguration(object sender, RoutedEventArgs e) => OpenUri($"https://ref1nd.github.io/sing-box-docs/{L.Language}/docs/configuration/");
-    private void OpenSourceCode(object sender, RoutedEventArgs e) => OpenUri("https://github.com/reF1nd/sing-box-for-windows");
-    private void OpenCoreSourceCode(object sender, RoutedEventArgs e) => OpenUri("https://github.com/reF1nd/sing-box");
+    private void OpenSourceCode(object sender, RoutedEventArgs e) => OpenUri("https://github.com/shizaishiben/sing-box-for-windows");
+    private void OpenCoreSourceCode(object sender, RoutedEventArgs e) => OpenUri("https://github.com/shizaishiben/sing-box");
     private void OpenReleases(object sender, RoutedEventArgs e) => OpenUri(UpdateInfo.ReleasesUrl);
 
     private static void OpenUri(string url) => _ = Launcher.LaunchUriAsync(new Uri(url));

@@ -43,14 +43,14 @@ internal static class Program
                     break;
                 case ["start"]:
                     if (WindowsService.RegisteredImagePath != null && !WindowsService.IsInstalled)
-                        throw new InvalidOperationException("The existing sing-box-reF1nd service belongs to another installation.");
+                        throw new InvalidOperationException("The existing sing-box-xuzhimo service belongs to another installation.");
                     Installer.Start([]);
                     break;
                 case ["stop"]:
                     if (WindowsService.RegisteredImagePath != null)
                     {
                         if (!WindowsService.IsInstalled)
-                            throw new InvalidOperationException("The existing sing-box-reF1nd service belongs to another installation.");
+                            throw new InvalidOperationException("The existing sing-box-xuzhimo service belongs to another installation.");
                         Installer.Stop();
                     }
                     break;
@@ -61,7 +61,7 @@ internal static class Program
                         return 3;
                     }
                     if (!WindowsService.IsInstalled)
-                        throw new InvalidOperationException("The existing sing-box-reF1nd service belongs to another installation.");
+                        throw new InvalidOperationException("The existing sing-box-xuzhimo service belongs to another installation.");
                     using (var controller = new ServiceController(WindowsService.Name))
                     {
                         var running = controller.Status == ServiceControllerStatus.Running;
@@ -78,11 +78,11 @@ internal static class Program
                     ServiceData.SetInsecureMode(enabled);
                     break;
                 case ["version"] or ["--version"]:
-                    Console.WriteLine($"SFW.Service-reF1nd version {BuildInfo.Version}");
+                    Console.WriteLine($"SFW.Service-xuzhimo version {BuildInfo.Version}");
                     Console.WriteLine($"sing-box version {Libbox.Version()}");
                     break;
                 default:
-                    Console.Error.WriteLine("Usage: SFW.Service-reF1nd [run | install | uninstall | start | stop | status | set-insecure-mode <true|false> | version]");
+                    Console.Error.WriteLine("Usage: SFW.Service-xuzhimo [run | install | uninstall | start | stop | status | set-insecure-mode <true|false> | version]");
                     return 87;
             }
             return 0;

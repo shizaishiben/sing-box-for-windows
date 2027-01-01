@@ -21,7 +21,7 @@ internal sealed partial class ToolsPage
     private RemoteServer? _server;
     private event Action? TaildropDownloadsUpdated;
     private static readonly string TransferCache = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "reF1nd", "SFW", "Transfers");
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "xuzhimo", "SFW", "Transfers");
     private static readonly TimeSpan CacheLifetime = TimeSpan.FromMinutes(10);
 
     internal void OpenTaildrop(string endpointTag)

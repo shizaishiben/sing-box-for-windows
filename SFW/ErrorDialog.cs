@@ -26,7 +26,7 @@ internal static class ErrorDialog
     internal static unsafe void ShowNative(nint owner, string title, string message, string close)
     {
         var text = message.Trim();
-        fixed (char* caption = "sing-box-reF1nd", heading = title, body = text, copyText = L.Get("Copy"), closeText = close)
+        fixed (char* caption = "sing-box-xuzhimo", heading = title, body = text, copyText = L.Get("Copy"), closeText = close)
         {
             var buttons = stackalloc NativeButton[2];
             var count = 0;
@@ -49,7 +49,7 @@ internal static class ErrorDialog
             {
                 if (TaskDialogIndirect(&config, out var result, 0, 0) < 0)
                 {
-                    MessageBoxW(owner, text.Length == 0 ? title : $"{title}\n{text}", "sing-box-reF1nd", 0x10);
+                    MessageBoxW(owner, text.Length == 0 ? title : $"{title}\n{text}", "sing-box-xuzhimo", 0x10);
                     return;
                 }
                 if (result == 101)

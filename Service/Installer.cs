@@ -10,7 +10,7 @@ namespace SFW.Service;
 internal static class Installer
 {
     private static readonly TimeSpan Timeout = TimeSpan.FromSeconds(30);
-    private const string LocalDumpsKey = @"SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\SFW-reF1nd.exe";
+    private const string LocalDumpsKey = @"SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\SFW-xuzhimo.exe";
 
     internal static void Install(string[] startup)
     {
@@ -18,7 +18,7 @@ internal static class Installer
         var oldImage = WindowsService.RegisteredImagePath;
         if (oldImage != null && !IsOwnedImagePath(oldImage))
         {
-            throw new InvalidOperationException("The existing sing-box-reF1nd service belongs to another installation.");
+            throw new InvalidOperationException("The existing sing-box-xuzhimo service belongs to another installation.");
         }
         RegisterCrashDumps();
         var wasRunning = oldImage != null && Stop();
@@ -26,7 +26,7 @@ internal static class Installer
         {
             Configure(oldImage == null, WindowsService.ImagePath);
             RunSc("failure", WindowsService.Name, "reset=", "86400", "actions=", "restart/5000/restart/5000/restart/5000");
-            RunSc("description", WindowsService.Name, "Privileged service for sing-box-reF1nd");
+            RunSc("description", WindowsService.Name, "Privileged service for sing-box-xuzhimo");
             Start(startup);
         }
         catch
@@ -99,7 +99,7 @@ internal static class Installer
         {
             if (!string.Equals(oldImage, WindowsService.ImagePath, StringComparison.OrdinalIgnoreCase))
             {
-                throw new InvalidOperationException("The existing sing-box-reF1nd service belongs to another installation.");
+                throw new InvalidOperationException("The existing sing-box-xuzhimo service belongs to another installation.");
             }
             Stop();
             RunSc("delete", WindowsService.Name);
@@ -120,7 +120,7 @@ internal static class Installer
     private static void Configure(bool create, string imagePath)
     {
         RunSc(create ? "create" : "config", WindowsService.Name, "binPath=", imagePath,
-            "displayname=", "sing-box for Windows (reF1nd)", "start=", "auto", "depend=", "Tcpip", "obj=", "LocalSystem");
+            "displayname=", "sing-box for Windows (xuzhimo)", "start=", "auto", "depend=", "Tcpip", "obj=", "LocalSystem");
     }
 
     private static void RunSc(params string[] arguments)

@@ -110,7 +110,7 @@ internal sealed partial class TrayMenu
         }
         else
         {
-            title.Text = runtime == _runtime ? "sing-box-reF1nd" : L.Get("ThisPC");
+            title.Text = runtime == _runtime ? "sing-box-xuzhimo" : L.Get("ThisPC");
             content.Children.Add(title);
             service.Margin = new Thickness(12, 0, -12, 0);
             connecting.Margin = new Thickness(12, 0, 0, 0);

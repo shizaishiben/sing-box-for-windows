@@ -22,7 +22,7 @@ function Initialize-TransitionStateStorage() {
         [Environment+SpecialFolder]::CommonApplicationData
     )
     $expectedPath = Join-Path `
-        (Join-Path $commonApplicationData "sing-box-reF1nd-installer") `
+        (Join-Path $commonApplicationData "sing-box-xuzhimo-installer") `
         "data-transition.json"
     if (-not [System.IO.Path]::GetFullPath($StatePath).Equals(
             [System.IO.Path]::GetFullPath($expectedPath),
@@ -215,7 +215,7 @@ function Get-WindowsProfiles() {
         $profiles[$UserSid] = [PSCustomObject]@{
             UserID = $UserSid
             DataPath = $dataPath
-            LegacyDataPath = Join-Path (Split-Path -Parent $dataPath) "sing-box-for-desktop-ref1nd"
+            LegacyDataPath = Join-Path (Split-Path -Parent $dataPath) "sing-box-for-desktop-xuzhimo"
         }
         return $profiles
     }
@@ -228,8 +228,8 @@ function Get-WindowsProfiles() {
         $profilePath = [Environment]::ExpandEnvironmentVariables($profileImagePath)
         $profiles[$profileKey.PSChildName] = [PSCustomObject]@{
             UserID = $profileKey.PSChildName
-            DataPath = Join-Path $profilePath "AppData\Roaming\sing-box-reF1nd"
-            LegacyDataPath = Join-Path $profilePath "AppData\Roaming\sing-box-for-desktop-ref1nd"
+            DataPath = Join-Path $profilePath "AppData\Roaming\sing-box-xuzhimo"
+            LegacyDataPath = Join-Path $profilePath "AppData\Roaming\sing-box-for-desktop-xuzhimo"
         }
     }
     return $profiles
@@ -486,7 +486,7 @@ function Test-InstalledTransition([object]$State) {
         [Microsoft.Win32.RegistryView]::Registry64
     )
     try {
-        $layout = $machine.OpenSubKey("SOFTWARE\reF1nd\sing-box")
+        $layout = $machine.OpenSubKey("SOFTWARE\xuzhimo\sing-box")
         if ($null -eq $layout) {
             return $false
         }

@@ -114,7 +114,7 @@ namespace Box.Installer
         public static string ReadDirectoryMarker(string path)
         {
             SafeFileHandle handle = CreateFile(
-                path + ":sing-box-reF1nd.installation-id",
+                path + ":sing-box-xuzhimo.installation-id",
                 GenericRead,
                 ShareRead | ShareWrite | ShareDelete,
                 IntPtr.Zero,
@@ -142,7 +142,7 @@ namespace Box.Installer
         public static void WriteDirectoryMarker(string path, string value)
         {
             SafeFileHandle handle = CreateFile(
-                path + ":sing-box-reF1nd.installation-id",
+                path + ":sing-box-xuzhimo.installation-id",
                 GenericWrite,
                 ShareRead,
                 IntPtr.Zero,

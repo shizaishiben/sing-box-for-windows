@@ -302,7 +302,7 @@ function Get-UserApplicationDataPath([string]$UserID) {
             throw "The application data directory contains a reparse point: $path"
         }
     }
-    return Join-Path $path "sing-box-reF1nd"
+    return Join-Path $path "sing-box-xuzhimo"
 }
 
 function Get-ProtectedOfficialPaths([string]$TargetUserSid = $UserSid) {
@@ -422,7 +422,7 @@ try {
         $commonApplicationData = [Environment]::GetFolderPath(
             [Environment+SpecialFolder]::CommonApplicationData
         )
-        $DaemonWorkingDirectory = Join-Path $commonApplicationData "sing-box-daemon-reF1nd"
+        $DaemonWorkingDirectory = Join-Path $commonApplicationData "sing-box-daemon-xuzhimo"
     }
     $workingDirectory = [System.IO.Path]::GetFullPath($DaemonWorkingDirectory)
     if (-not [string]::IsNullOrWhiteSpace($ApplicationDataDirectory)) {
@@ -579,7 +579,7 @@ try {
         [System.Security.Principal.SecurityIdentifier]
     ))
     if ($rules.Count -eq 3 -or $rules.Count -eq 4) {
-        $expectedIdentities[(Get-ServiceSid "sing-box-daemon-reF1nd")] = $false
+        $expectedIdentities[(Get-ServiceSid "sing-box-daemon-xuzhimo")] = $false
     }
     if ($rules.Count -eq 4) {
         $legacyUser = $UserSid
